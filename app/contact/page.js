@@ -2,8 +2,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 // TODO: replace with your real contact details.
-const CONTACT_EMAIL = "contact@medianox.gg";
-const DISCORD_INVITE = "https://discord.gg/your-invite";
+const DISCORD_INVITE = "https://discord.gg/szM63J4u26";
 
 export default function ContactPage() {
   return (
